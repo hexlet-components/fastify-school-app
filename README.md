@@ -20,6 +20,12 @@
 
 Учебное приложение на [Fastify](https://fastify.dev/): курсы, уроки и запись студентов. Сделано как самостоятельная работа курса по Fastify, поэтому показывает не библиотеку по отдельности, а собранный из них проект: маршруты, шаблоны, валидация формы, работа с базой.
 
+## Запуск в браузере
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/hexlet-components/fastify-school-app?quickstart=1)
+
+Кнопка открывает проект в редакторе GitHub Codespaces. Node.js, pnpm и зависимости ставятся сами при создании, это занимает несколько минут. Когда установка закончится, выполните в терминале `make test` или `make dev`.
+
 ## Requirement
 
 - NodeJS v26
