@@ -27,7 +27,7 @@
     "@fastify/flash": "^6.0.6",
     "@fastify/formbody": "^9.0.1",
     "@fastify/secure-session": "^8.4.2",
-    "@fastify/static": "^10.1.10",
+    "@fastify/static": "^11.0.0",
     "@fastify/view": "^12.0.1",
     "eta": "^4.6.0",
     "fastify": "^5.12.8",
@@ -41,7 +41,7 @@
     "oxlint": "^1.91.0",
     "tailwindcss": "^4.3.4",
     "vite": "^8.4.6",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.31.0"
 }
